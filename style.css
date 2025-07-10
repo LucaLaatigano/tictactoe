@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#main-div{
+    margin-top: 125px;
+    width: 400px;
+    height: 450px;
+    border: 1px solid black;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px black;
+}
+
+#buttons{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 100px; 
+    gap: 40px;  
+}
+#title{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 40px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15)
+}
+.tic {
+  color: #2c3e50; 
+}
+
+.tac {
+  color: #3498db; 
+}
+
+.toe {
+  color: #2c3e50;
+}
+button{
+    width: 190px;
+    height: 50px;
+    margin-left: 106px;
+    color: white;
+    border-radius: 20px;
+    font-size: 25px;
+    border: none;
+    font-family: inherit;
+    transition: transform 0.2s ease;
+}
+#buttons button:first-child{
+    background-color: #3498db;
+}
+#buttons button:last-child{
+    background-color: #e74c3c;
+}
+
+/*Tic tac toe board styles*/
+.tateti-board {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    border: 3px solid black;
+    box-shadow: 4px 4px 20px #2c3e50;
+    border-radius: 20px;
+    width: 600px;
+    height: 550px;
+    padding-top: 45px;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 150px;
+  height: 150px;
+  font-size: 48px;
+  text-align: center;
+  line-height: 100px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.border-bottom {
+  border-bottom: 5px solid black;
+}
+
+.border-right {
+  border-right: 5px solid black;
+}
+
+.cell:hover {
+  background-color: #e0e0e0;
+}
+
+
+/*Styles*/
+#returnBtn{
+    margin-top: -30px;
+}
+#backBtn{
+    color: #3498db;
+    width: 100px;
+    margin-top: 75px;
+    justify-content: center;
+    padding-top: 5px;
+    margin-left: 500px;
+    color: white;
+}
+#separation{
+    display: flex;
+    flex-direction: column;
+}
+.middle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    pointer-events: none;
+}
+
+
+#winner, #draw {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 15px;
+    font-size: 36px;
+    font-weight: bold;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    #main-div {
+        width: 90%;
+        height: auto;
+        margin-top: 80px;
+    }
+
+    #title {
+        font-size: 32px;
+    }
+
+    #buttons {
+        margin-top: 60px;
+        gap: 30px;
+    }
+
+    button {
+        width: 100%;
+        max-width: 250px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 20px;
+    }
+
+    #tateti-board{
+      height: 390px;
+      width: 500px;
+    }
+
+    .cell {
+        width: 100px;
+        height: 100px;
+        font-size: 36px;
+        line-height: 100px;
+    }
+
+    #backBtn {
+        margin: 40px auto 0;
+        width: 120px;
+        font-size: 18px;
+    }
+
+    #winner, #draw {
+        font-size: 28px;
+        padding: 15px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    #main-div{
+      height: 340px;
+    }
+    #tateti-board{
+      height: 330px;
+      width: 500px;
+    }
+    #backBtn{
+      margin-top: 100px;
+    }
+    #title {
+        font-size: 26px;
+    }
+
+    .cell {
+        width: 90px;
+        height: 90px;
+        font-size: 30px;
+        line-height: 90px;
+    }
+
+    #winner, #draw {
+        font-size: 22px;
+        padding: 12px 20px;
+    }
+}
